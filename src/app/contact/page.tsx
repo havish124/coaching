@@ -6,8 +6,11 @@ import {
   Clock,
 } from "@phosphor-icons/react/dist/ssr";
 import { Container } from "@/components/site/container";
-import { ContactForm } from "@/components/site/contact-form";
+import { NotionEmbed } from "@/components/site/notion-embed";
 import { Reveal } from "@/components/motion/reveal";
+
+const ENQUIRY_FORM_URL =
+  "https://season-sale-05c.notion.site/ebd//3902addd61fb804bbf3ccfaf4236bf5e";
 
 export const metadata: Metadata = {
   title: "Contact",
@@ -69,8 +72,8 @@ export default function ContactPage() {
               to your operation.
             </p>
 
-            <div className="mt-10 max-w-xl rounded-3xl border border-border bg-card p-7 sm:p-9">
-              <ContactForm />
+            <div className="mt-10">
+              <NotionEmbed src={ENQUIRY_FORM_URL} title="Academiq enquiry form" />
             </div>
           </Reveal>
 
