@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//Users/havishagarwal/.claude/**)",
+      "Bash(mkdir -p ~/.claude/skills)",
+      "Bash(curl -sL -o /private/tmp/claude-501/-Users-havishagarwal-Desktop-claude/3bedd749-6f13-4434-bd98-0f515f77080f/scratchpad/skills.tar.gz https://github.com/anthropics/skills/archive/refs/heads/main.tar.gz)",
+      "Bash(tar -xzf skills.tar.gz)",
+      "Bash(curl -sL https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/main/README.md)"
+    ]
+  }
+}
